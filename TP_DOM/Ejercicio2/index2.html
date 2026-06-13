@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 2 - Semáforo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; text-align: center; }
+    .semaforo { display: inline-block; padding: 20px; background: #222; border-radius: 20px; }
+    .light { width: 100px; height: 100px; border-radius: 50%; margin: 10px auto; background: #444; opacity: 0.4; }
+    .light.active { opacity: 1; box-shadow: 0 0 20px rgba(255,255,255,0.4); }
+    .red { background: red; }
+    .yellow { background: yellow; }
+    .green { background: green; }
+    .controls { margin-top: 20px; }
+    .controls button { margin: 0 5px; padding: 10px 16px; }
+  </style>
+</head>
+<body>
+  <h1>Semáforo de colores</h1>
+  <div class="semaforo">
+    <div id="redLight" class="light red"></div>
+    <div id="yellowLight" class="light yellow"></div>
+    <div id="greenLight" class="light green"></div>
+  </div>
+  <div class="controls">
+    <button id="btnRed">Rojo</button>
+    <button id="btnYellow">Amarillo</button>
+    <button id="btnGreen">Verde</button>
+  </div>
+  <script src="ej2.js" defer></script>
+</body>
+</html>

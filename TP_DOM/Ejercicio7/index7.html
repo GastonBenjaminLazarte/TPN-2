@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 7 - Generador de tarjetas</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    form { max-width: 360px; }
+    label, input, button { display: block; width: 100%; margin-top: 10px; }
+    input { padding: 8px; }
+    button { padding: 10px; }
+    .cards { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card { border: 1px solid #ccc; border-radius: 8px; padding: 16px; }
+    .card h2 { margin: 0 0 8px; font-size: 1.2rem; }
+  </style>
+</head>
+<body>
+  <h1>Generador de tarjetas de perfil</h1>
+  <form id="profileForm">
+    <label for="nameInput">Nombre:</label>
+    <input id="nameInput" type="text" placeholder="Nombre" required>
+
+    <label for="roleInput">Rol:</label>
+    <input id="roleInput" type="text" placeholder="Rol" required>
+
+    <label for="ageInput">Edad:</label>
+    <input id="ageInput" type="number" placeholder="Edad" required>
+
+    <button id="createCardButton" type="submit">Crear tarjeta</button>
+  </form>
+  <div class="cards" id="cardsContainer"></div>
+  <script src="ej7.js" defer></script>
+</body>
+</html>

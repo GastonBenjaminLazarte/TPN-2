@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 3 - Login</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    form { max-width: 360px; }
+    label, input, button { display: block; width: 100%; margin-top: 10px; }
+    input { padding: 8px; }
+    button { padding: 10px; }
+    #message { margin-top: 16px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Formulario de Login</h1>
+  <form id="loginForm">
+    <label for="usernameInput">Nombre de usuario:</label>
+    <input id="usernameInput" type="text" placeholder="Usuario" required>
+
+    <label for="passwordInput">Contraseña:</label>
+    <input id="passwordInput" type="password" placeholder="Contraseña" required>
+
+    <button id="loginButton" type="submit">Ingresar</button>
+  </form>
+  <div id="message"></div>
+  <script src="ej3.js" defer></script>
+</body>
+</html>
